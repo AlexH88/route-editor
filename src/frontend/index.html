@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Route Editor</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <div id="map" style="height: 500px;"></div>
+    <div>
+        <input type="text" id="routeName" placeholder="Название маршрута">
+        <button id="saveRoute">Сохранить</button>
+        <select id="routeList"></select>
+        <button id="loadRoute">Загрузить</button>
+        <button id="startStream">Начать стрим</button>
+        <button id="joinStream">Смотреть стрим</button>
+    </div>
+    <video id="localVideo" autoplay muted width="300"></video>
+    <video id="remoteVideo" autoplay width="300"></video>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</body>
+</html>

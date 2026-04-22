@@ -1,0 +1,28 @@
+# Зависимости
+node_modules/
+
+# Логи
+logs/
+*.log
+
+# Переменные окружения (секреты)
+.env
+.env.local
+.env.*.local
+
+# Сборка фронтенда
+public/
+dist/
+
+# Файлы Prisma (генерируемые)
+prisma/migrations/
+prisma/*.db
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
